@@ -39,7 +39,6 @@ _Front-loaded all Easies for breadth + confidence before pattern-by-pattern Medi
 #### Stack
 
 - [Valid Parentheses](https://neetcode.io/problems/validate-parentheses) (E) · 0/4
-- [Min Stack](https://neetcode.io/problems/minimum-stack) (E) · 0/4
 
 #### Binary Search
 
@@ -57,7 +56,6 @@ _Front-loaded all Easies for breadth + confidence before pattern-by-pattern Medi
 - [Maximum Depth of Binary Tree](https://neetcode.io/problems/depth-of-binary-tree) (E) · 0/4
 - [Diameter of Binary Tree](https://neetcode.io/problems/binary-tree-diameter) (E) · 0/4
 - [Same Tree](https://neetcode.io/problems/same-binary-tree) (E) · 0/4
-- [Lowest Common Ancestor of a BST](https://neetcode.io/problems/lowest-common-ancestor-in-binary-search-tree) (E) · 0/4
 - [Balanced Binary Tree](https://neetcode.io/problems/balanced-binary-tree) (E) · 0/4
 - [Subtree of Another Tree](https://neetcode.io/problems/subtree-of-a-binary-tree) (E) · 0/4
 
@@ -131,6 +129,7 @@ _Front-loaded all Easies for breadth + confidence before pattern-by-pattern Medi
 
 #### Stack
 
+- [Min Stack](https://neetcode.io/problems/minimum-stack) (M) · 0/4
 - [Evaluate Reverse Polish Notation](https://neetcode.io/problems/evaluate-reverse-polish-notation) (M) · 0/4
 - [Daily Temperatures](https://neetcode.io/problems/daily-temperatures) (M) · 0/4
 - [Car Fleet](https://neetcode.io/problems/car-fleet) (M) · 0/4
@@ -160,6 +159,7 @@ _Front-loaded all Easies for breadth + confidence before pattern-by-pattern Medi
 - [Binary Tree Right Side View](https://neetcode.io/problems/binary-tree-right-side-view) (M) · 0/4
 - [Count Good Nodes in Binary Tree](https://neetcode.io/problems/count-good-nodes-in-binary-tree) (M) · 0/4
 - [Validate Binary Search Tree](https://neetcode.io/problems/valid-binary-search-tree) (M) · 0/4
+- [Lowest Common Ancestor of a BST](https://neetcode.io/problems/lowest-common-ancestor-in-binary-search-tree) (M) · 0/4
 - [Kth Smallest Element in a BST](https://neetcode.io/problems/kth-smallest-integer-in-bst) (M) · 0/4
 - [Construct Binary Tree from Preorder and Inorder Traversal](https://neetcode.io/problems/binary-tree-from-preorder-and-inorder-traversal) (M) · 0/4
 - [Find Duplicate Subtrees](https://leetcode.com/problems/find-duplicate-subtrees/) (M) (lc-only) · 0/4
@@ -238,6 +238,7 @@ _Front-loaded all Easies for breadth + confidence before pattern-by-pattern Medi
 - [Coin Change II](https://neetcode.io/problems/coin-change-ii) (M) (variant of: Coin Change) · 0/4
 - [Target Sum](https://neetcode.io/problems/target-sum) (M) · 0/4
 - [Interleaving String](https://neetcode.io/problems/interleaving-string) (M) · 0/4
+- [Edit Distance](https://neetcode.io/problems/edit-distance) (M) · 0/4
 - [Stone Game](https://neetcode.io/problems/stone-game) (M) (nc-150+) · 0/4
 - [Stone Game II](https://neetcode.io/problems/stone-game-ii) (M) (nc-150+) · 0/4
 
@@ -322,7 +323,6 @@ _Front-loaded all Easies for breadth + confidence before pattern-by-pattern Medi
 
 - [Longest Increasing Path In a Matrix](https://neetcode.io/problems/longest-increasing-path-in-matrix) (H) · 0/4
 - [Distinct Subsequences](https://neetcode.io/problems/count-subsequences) (H) · 0/4
-- [Edit Distance](https://neetcode.io/problems/edit-distance) (H) · 0/4
 - [Burst Balloons](https://neetcode.io/problems/burst-balloons) (H) · 0/4
 - [Regular Expression Matching](https://neetcode.io/problems/regular-expression-matching) (H) · 0/4
 
