@@ -142,7 +142,7 @@ _Front-loaded all Easies for breadth + confidence before pattern-by-pattern Medi
 - [Search in Rotated Sorted Array](https://neetcode.io/problems/find-target-in-rotated-sorted-array) (M) · 0/4
 - [Time Based Key Value Store](https://neetcode.io/problems/time-based-key-value-store) (M) · 0/4
 
-### Phase 2 — Linked List + Trees (4 new/day)
+### Phase 2 — Linked List + Trees + Graphs (4 new/day)
 
 #### Linked List
 
@@ -165,6 +165,23 @@ _Front-loaded all Easies for breadth + confidence before pattern-by-pattern Medi
 - [Find Duplicate Subtrees](https://leetcode.com/problems/find-duplicate-subtrees/) (M) (lc-only) · 0/4
 - [Binary Search Tree Iterator](https://neetcode.io/problems/binary-search-tree-iterator) (M) (nc-150+) · 0/4
 - [Build Binary Tree From Char Frequencies](./problems/company/build-binary-tree-from-char-frequencies.md) (M) (company question) · 0/4
+
+#### Graphs
+
+- [Number of Islands](https://neetcode.io/problems/count-number-of-islands) (M) · 0/4
+- [Max Area of Island](https://neetcode.io/problems/max-area-of-island) (M) · 0/4
+- [Clone Graph](https://neetcode.io/problems/clone-graph) (M) · 0/4
+- [Walls and Gates](https://neetcode.io/problems/islands-and-treasure) (M) · 0/4
+- [Rotting Oranges](https://neetcode.io/problems/rotting-fruit) (M) · 0/4
+- [Pacific Atlantic Water Flow](https://neetcode.io/problems/pacific-atlantic-water-flow) (M) · 0/4
+- [Surrounded Regions](https://neetcode.io/problems/surrounded-regions) (M) · 0/4
+- [Course Schedule](https://neetcode.io/problems/course-schedule) (M) · 0/4
+- [Course Schedule II](https://neetcode.io/problems/course-schedule-ii) (M) (variant of: Course Schedule) · 0/4
+- [Graph Valid Tree](https://neetcode.io/problems/valid-tree) (M) · 0/4
+- [Number of Connected Components in an Undirected Graph](https://neetcode.io/problems/count-connected-components) (M) · 0/4
+- [Redundant Connection](https://neetcode.io/problems/redundant-connection) (M) · 0/4
+- [Find All Possible Recipes](./problems/company/find-all-possible-recipes.md) (M) (company question) · 0/4
+- [Grid Reachability Within Max Time](./problems/company/grid-reachability-within-max-time.md) (M) (company question) · 0/4
 
 ### Phase 3 — Heap + Backtracking (4 new/day)
 
@@ -192,24 +209,7 @@ _Front-loaded all Easies for breadth + confidence before pattern-by-pattern Medi
 - [Implement Trie Prefix Tree](https://neetcode.io/problems/implement-prefix-tree) (M) · 0/4
 - [Design Add and Search Words Data Structure](https://neetcode.io/problems/design-word-search-data-structure) (M) · 0/4
 
-### Phase 4 — Graphs + DP (4 new/day)
-
-#### Graphs
-
-- [Number of Islands](https://neetcode.io/problems/count-number-of-islands) (M) · 0/4
-- [Max Area of Island](https://neetcode.io/problems/max-area-of-island) (M) · 0/4
-- [Clone Graph](https://neetcode.io/problems/clone-graph) (M) · 0/4
-- [Walls and Gates](https://neetcode.io/problems/islands-and-treasure) (M) · 0/4
-- [Rotting Oranges](https://neetcode.io/problems/rotting-fruit) (M) · 0/4
-- [Pacific Atlantic Water Flow](https://neetcode.io/problems/pacific-atlantic-water-flow) (M) · 0/4
-- [Surrounded Regions](https://neetcode.io/problems/surrounded-regions) (M) · 0/4
-- [Course Schedule](https://neetcode.io/problems/course-schedule) (M) · 0/4
-- [Course Schedule II](https://neetcode.io/problems/course-schedule-ii) (M) (variant of: Course Schedule) · 0/4
-- [Graph Valid Tree](https://neetcode.io/problems/valid-tree) (M) · 0/4
-- [Number of Connected Components in an Undirected Graph](https://neetcode.io/problems/count-connected-components) (M) · 0/4
-- [Redundant Connection](https://neetcode.io/problems/redundant-connection) (M) · 0/4
-- [Find All Possible Recipes](./problems/company/find-all-possible-recipes.md) (M) (company question) · 0/4
-- [Grid Reachability Within Max Time](./problems/company/grid-reachability-within-max-time.md) (M) (company question) · 0/4
+### Phase 4 — Advanced Graphs + DP (4 new/day)
 
 #### Advanced Graphs
 
